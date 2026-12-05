@@ -1,0 +1,19 @@
+PERBAIKAN FITUR EDIT DAN HAPUS JADWAL
+
+1. Pada halaman Jadwal Posyandu, kolom AKSI JADWAL menampilkan tombol EDIT dan HAPUS dengan warna yang jelas.
+2. Tombol hanya tersedia untuk akun dengan peran admin atau kader.
+3. Jika masuk sebagai masyarakat, halaman menampilkan pemberitahuan bahwa akun masyarakat hanya dapat melihat jadwal.
+4. Untuk mengedit, tekan EDIT pada baris jadwal. Formulir di bagian atas akan terisi; ubah data lalu tekan SIMPAN PERUBAHAN.
+5. Untuk menghapus, tekan HAPUS dan konfirmasi tindakan.
+
+PENTING: Setelah mengganti file, keluar (logout) lalu login kembali agar peran akun di sesi diperbarui.
+Akun demo bawaan database: admin / admin123 dan kader / admin123. Ganti password demo sebelum penggunaan nyata.
+
+CARA MEMASANG:
+- Backup folder lama terlebih dahulu.
+- Ekstrak ZIP ini.
+- Salin folder posyandu_digital ke C:\xampp\htdocs\ dan izinkan replace file.
+- Jangan mengimpor ulang database.
+- Buka http://localhost/posyandu_digital/schedules.php
+- Pastikan login sebagai admin atau kader.
+- Jika layar HP, geser tabel ke kanan/kiri untuk melihat kolom AKSI JADWAL.

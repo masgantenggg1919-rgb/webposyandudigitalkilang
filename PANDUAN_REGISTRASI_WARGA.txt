@@ -1,0 +1,19 @@
+FITUR REGISTRASI WARGA - POSYANDU DIGITAL
+
+Fitur:
+- Warga dapat membuat akun sendiri melalui tombol "Daftar Warga" pada halaman utama atau tautan registrasi di halaman masuk.
+- Pendaftar membuat username dan kata sandi (minimal 8 karakter).
+- Saat registrasi, pendaftar sekaligus mengisi satu data peserta (Balita, Ibu Hamil, atau Lansia).
+- Akun otomatis dibuat dengan peran masyarakat dan data peserta langsung dihubungkan ke akun tersebut.
+- Kata sandi disimpan menggunakan password_hash PHP.
+
+Cara menggunakan:
+1. Ekstrak folder website ke htdocs.
+2. Pastikan database posyandu_digital yang lama tetap digunakan.
+3. Buka http://localhost/posyandu_digital/ lalu pilih "Daftar Warga".
+4. Isi data akun dan data peserta, kemudian tekan "Daftar Sekarang".
+5. Setelah berhasil, masuk menggunakan username dan kata sandi yang didaftarkan.
+6. Warga dapat membuka menu Catatan Saya untuk melihat catatan peserta yang terhubung.
+
+Tidak perlu mengubah struktur database untuk fitur ini. Fitur menggunakan tabel users dan participants yang sudah ada di database.sql.
+Catatan: Satu kali registrasi membuat satu profil peserta. Jika satu keluarga perlu menghubungkan beberapa peserta ke akun yang sama, kader/admin dapat mengaturnya melalui menu Manajemen Akun.

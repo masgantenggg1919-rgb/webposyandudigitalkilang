@@ -1,0 +1,27 @@
+POSYANDU DIGITAL - PENGEMBANGAN VERSI 2
+
+1. DESAIN GLOBAL
+- assets/style.css: penyegaran visual untuk sidebar, header, dashboard, kartu statistik, tabel, formulir, tombol, notifikasi, dan responsif HP.
+- partials/header.php dan partials/footer.php dipertahankan agar alur navigasi dan sesi tetap sama.
+
+2. JADWAL POSYANDU
+- schedules.php: ditambahkan fungsi Edit dan Hapus untuk Admin/Kader.
+- Edit membuka formulir yang sudah terisi data lama.
+- Hapus meminta konfirmasi sebelum menghapus.
+- Semua aksi POST memakai token CSRF dan pembatasan role Admin/Kader.
+- Ditambahkan sorotan agenda terdekat.
+
+3. DATABASE
+- Tidak ada perubahan struktur database.
+- Tidak perlu import ulang database.sql.
+
+CARA MEMASANG
+1. Backup folder website lama terlebih dahulu.
+2. Ekstrak ZIP ini.
+3. Salin folder posyandu_digital ke C:\xampp\htdocs\ (atau ganti file lama setelah backup).
+4. Jalankan Apache dan MySQL.
+5. Buka http://localhost/posyandu_digital
+6. Login sebagai Admin atau Kader untuk menguji tombol Edit/Hapus pada Jadwal Posyandu.
+
+CATATAN
+Versi ini adalah penyegaran antarmuka dan pengembangan CRUD jadwal. Lakukan pengujian fungsi pada data uji sebelum dipakai dengan data kesehatan masyarakat sebenarnya.
